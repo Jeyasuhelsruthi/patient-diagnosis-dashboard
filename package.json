@@ -1,0 +1,15 @@
+{
+  "name": "patient-diagnosis-dashboard",
+  "version": "1.0.0",
+  "description": "Patient Diagnosis Dashboard",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "dev": "node backend/server.js",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5"
+  }
+}

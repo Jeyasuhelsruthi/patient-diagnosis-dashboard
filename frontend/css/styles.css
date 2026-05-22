@@ -1,0 +1,104 @@
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.card {
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    border: 1px solid rgba(0, 0, 0, 0.125);
+    margin-bottom: 1rem;
+}
+
+.card-header {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.125);
+    font-weight: 600;
+}
+
+.summary-card {
+    transition: transform 0.2s;
+}
+
+.summary-card:hover {
+    transform: translateY(-2px);
+}
+
+.critical {
+    background: linear-gradient(45deg, #dc3545, #c82333);
+    color: white;
+}
+
+.moderate {
+    background: linear-gradient(45deg, #ffc107, #e0a800);
+    color: white;
+}
+
+.stable {
+    background: linear-gradient(45deg, #28a745, #218838);
+    color: white;
+}
+
+.total {
+    background: linear-gradient(45deg, #007bff, #0056b3);
+    color: white;
+}
+
+.gauge-container {
+    position: relative;
+}
+
+.status-badge {
+    font-size: 0.75em;
+    padding: 0.25em 0.5em;
+}
+
+.table th {
+    border-top: none;
+    font-weight: 600;
+    color: #495057;
+}
+
+#patientMap {
+    border-radius: 0.375rem;
+    overflow: hidden;
+}
+
+.pagination .page-link {
+    color: #007bff;
+}
+
+.pagination .page-item.active .page-link {
+    background-color: #007bff;
+    border-color: #007bff;
+}
+
+/* Real-time pulse animation */
+.real-time-pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { opacity: 1; }
+    50% { opacity: 0.5; }
+    100% { opacity: 1; }
+}
+
+/* Severity indicators */
+.severity-low { color: #28a745; }
+.severity-medium { color: #ffc107; }
+.severity-high { color: #dc3545; }
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .card-body {
+        padding: 1rem;
+    }
+    
+    #patientMap {
+        height: 300px !important;
+    }
+    
+    .gauge-container {
+        height: 120px !important;
+    }
+}
